@@ -5,7 +5,7 @@
 
 ---
 
-### Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger
+### Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux
 
 Atividade executada seguindo as orientações contidas nos vídeos e descrições do desafio pulicados na [Descrição do Desafio](https://web.dio.me/project/criando-um-ataque-de-brute-force-de-senhas-com-medusa-e-kali-linux/learning/6f6c8bd8-cf1e-4f83-9cc4-b3dedc375b96).
 <small><sup>Obs.: O link acima somente é acessado através de uma conta na plataforma DIO.</sup></small>
