@@ -101,7 +101,7 @@ Ao concluir este projeto você deverá ser capaz de:
 - No Metasploitable/DVWA: FTP (vsftpd) ativo, web app DVWA ativo, SMB (Samba) ativo.
 
 
-Referência: Medusa é um brute-forcer modular que suporta vários protocolos (FTP, SSH, HTTP, web-form, SMB via módulo `smbnt`, etc.). :contentReference[oaicite:0]{index=0}
+Referência: Medusa é um brute-forcer modular que suporta vários protocolos (FTP, SSH, HTTP, web-form, SMB via módulo `smbnt`, etc.).
 
 ---
 
@@ -202,11 +202,11 @@ sudo tcpdump -i eth0 host 192.168.56.102 -w results/ftp_traffic.pcap
 
 ### 12. Referências:
 
-- [Medusa man page / documentação](https://www.mankier.com/1/medusa?utm_source=chatgpt.com)
-- [Artigo tutorial: "How to use Medusa..."](https://www.freecodecamp.org/news/how-to-use-medusa-for-fast-multi-protocol-brute-force-attacks-security-tutorial/?utm_source=chatgpt.com)
-- [Debian package docs (módulo smbnt referência)](https://sources.debian.org/src/medusa/2.2-4/doc/medusa.html/?utm_source=chatgpt.com)
-- [Kali tools page (Medusa overview)](https://www.kali.org/tools/medusa/?utm_source=chatgpt.com)
-- [HTB Academy / Broken Authentication material (contexto pedagógico)](https://academy.hackthebox.com/course/preview/login-brute-forcing?utm_source=chatgpt.com)
+- [Medusa man page / documentação](https://www.mankier.com/1/medusa)
+- [Artigo tutorial: "How to use Medusa..."](https://www.freecodecamp.org/news/how-to-use-medusa-for-fast-multi-protocol-brute-force-attacks-security-tutorial/)
+- [Debian package docs (módulo smbnt referência)](https://sources.debian.org/src/medusa/2.2-4/doc/medusa.html/)
+- [Kali tools page (Medusa overview)](https://www.kali.org/tools/medusa/)
+- [HTB Academy / Broken Authentication material (contexto pedagógico)](https://academy.hackthebox.com/course/preview/login-brute-forcing)
 
 ---
 
