@@ -15,7 +15,7 @@ Atividade executada seguindo as orientações contidas nos vídeos e descriçõe
 ### Entendendo o Desafio
 
 > *Agora é a sua hora de brilhar e construir um perfil de destaque na DIO!* Explore todos os conceitos abordados até aqui, aplique os conhecimentos adquiridos nas aulas e *documente sua experiência para demonstrar sua compreensão dos temas discutidos.*
->
+  
 ### Descrição do Desafio
 
 > Implementar, documentar e compartilhar um projeto prático utilizando *Kali Linux* e a ferramenta *Medusa*, em conjunto com ambientes vulneráveis (por exemplo, *Metasploitable 2* e *DVWA*), para simular cenários de ataque de força bruta e exercitar medidas de prevenção.
@@ -27,32 +27,27 @@ Atividade executada seguindo as orientações contidas nos vídeos e descriçõe
 > - *Documentar os testes*: wordlists simples, comandos utilizados, validação de acessos e recomendações de mitigação.
 >
 > ⚠️ *Atenção: Este desafio é flexível!* Você pode seguir os cenários propostos (FTP, DVWA, SMB) *ou* adaptar à sua realidade: experimentar outras ferramentas, criar novas wordlists, explorar módulos/serviços diferentes, ou apenas *documentar em detalhes* o que aprendeu, com estudos, reflexões e exemplos de código. O mais importante é demonstrar seu entendimento e compartilhar sua jornada de aprendizado!
->
-> ### Objetivos de Aprendizagem
+  
+> ### Objetivos de Aprendizagem  
+  
 > *Ao concluir este desafio, você será capaz de:*
 
 > - Compreender ataques de força bruta em diferentes serviços (FTP, Web, SMB);
-
 > - Utilizar o *Kali Linux* e o *Medusa* para auditoria de segurança em ambiente controlado;
-
 > - Documentar processos técnicos de forma clara e estruturada;
-
 > - Reconhecer vulnerabilidades comuns e propor medidas de mitigação;
-
 > - Utilizar o GitHub como portfólio técnico para compartilhar documentação e evidências.
->
+  
 > ### Entrega do Desafio
 
 > *Para concluir este desafio, você deverá:*
 
 > 1. *Assistir a todas as vídeo-aulas*
-> Não pule nenhuma etapa! As aulas contêm informações essenciais para o sucesso do seu projeto.
-
-> 2. *Criar um repositório público no GitHub contendo:*
-> Um arquivo README.md detalhado;
+> Não pule nenhuma etapa! As aulas contêm informações essenciais para o sucesso do seu projeto.  
+> 2. *Criar um repositório público no GitHub contendo:* 
+> Um arquivo ```README.md``` detalhado;
 > Quaisquer arquivos adicionais relevantes (wordlists, scripts, configurações);
-> Opcionalmente, capturas de tela organizadas em uma pasta /images.
-
+> Opcionalmente, capturas de tela organizadas em uma pasta ```/images```.  
 > 3. *Enviar o link do seu repositório* e uma breve descrição clicando no botão “Entregar Projeto”.
 >
 > ### Descrição em Informações
